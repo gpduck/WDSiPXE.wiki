@@ -1,10 +1,11 @@
 ## Device Properties
 
-| Name               | Value         |
-|-------------------:|-------------- |
-| Device ID Property | WDS.Device.ID |
+| Name               | Value         | Format            |
+|-------------------:|-------------- |-------------------|
+| Device ID Property | WDS.Device.ID | 00-00-00-00-00-00 |
 
-URL Example: http://localhost/TemplateName/00-11-22-33-44-55
+**URL Example**  
+http://localhost/TemplateName/00-11-22-33-44-55
 
 This will locate a device with WDS.Device.ID set to 00-11-22-33-44-55 in the wdssdc.ini file and use it's values to generate /Views/TemplateName.cshtml.
 
