@@ -3,3 +3,4 @@
 1. Configure the desired provider in the web.config (see [[WDS|Provider: WDS]], [[MDT|Provider: MDT]], or [[AD|Provider: AD]])
 1. [[Create templates|Creating Templates]]
 1. [[Advanced Templates]]
+1. [[Sample Templates]]
