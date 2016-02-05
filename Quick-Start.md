@@ -1,10 +1,3 @@
-- [[Installation and Configuration]]
-  - [[Providers - WDS|wds]]
-  - [[Providers - Active Directory|ad]]
-  - [[Providers - MDT|mdt]]
-- [[Creating Templates]]
-- [[Advanced Templates]]
-
 Quick Start
 ===========
 
