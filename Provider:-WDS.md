@@ -1,0 +1,16 @@
+## Device Properties
+
+| Name               | Value         |
+|-------------------:|-------------- |
+| Device ID Property | WDS.Device.ID |
+
+## AppSettings
+
+| Name                  | Definition                               | Mandatory | Value/Examples   |
+|-----------------------|------------------------------------------|-----------|------------------|
+| DeviceRepository      | Configures the type of repository to use.| true      | WDS              |
+| WDS.RemoteInstallPath | Path to the RemoteInstall folder.        | false[1]  | e:\RemoteInstall |
+
+[1] If not specified, the repository will use the value configured in the registry to locate the RemoteInstall folder.  Manually configuring this value should only be done for testing purposes.
+
+The WDS provider uses the wdssdc.ini file found in your remote install folder (by default `c:\RemoteInstall\Stores\wdssdc\wdssdc.ini`).  The lookup value will be the MAC address of the staged device in the format `00-11-22-33-44-55`.  All the values present in the device's section will be added to the @Model in the template.  In addition, the `WDS.Device.ID` value will be duplicated as `ID` for convenience.
